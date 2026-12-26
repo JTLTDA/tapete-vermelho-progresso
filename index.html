@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#130a0c">
+<title>Tapete Vermelho · Progresso da dublagem ao vivo</title>
+<meta name="description" content="Painel ao vivo da dublagem de Tapete Vermelho: Duelo de Estrelas: falas, Quiz de 500 perguntas, pergunta atual, fila, ritmo, término estimado e agentes trabalhando. Tudo numa tela só.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tapete Vermelho · Progresso da dublagem ao vivo">
+<meta property="og:description" content="Falas 149/149, Quiz em andamento, pergunta atual, fila, término estimado e quem está trabalhando. Tudo numa tela só.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='%23931a29'/%3E%3Cpath d='M32 11l4.6 9.5 10.4 1.5-7.5 7.3 1.8 10.3L32 35l-9.3 4.6 1.8-10.3-7.5-7.3 10.4-1.5z' fill='%23ffd27a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="app" data-conexao="carregando" data-modo="vazio" data-lote="">
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-microfone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.6" width="6" height="11.4" rx="3"/><path d="M4.8 11.4a7.2 7.2 0 0 0 14.4 0M12 18.6v2.8M8.6 21.4h6.8"/></g></symbol>
+    <symbol id="i-claquete" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.6 20.6 4l.9 3.9L4 12.4zM4.2 12.4h15.9v6.7a2 2 0 0 1-2 2H6.2a2 2 0 0 1-2-2z"/><path d="m8.6 7.4 2.2 3.8M13.4 6.2l2.2 3.8M18.2 5.1l2.1 3.8"/></g></symbol>
+    <symbol id="i-pulso" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12.5h4l2.3-6.2 4.2 12.4 2.6-6.2H22"/></g></symbol>
+    <symbol id="i-controle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.4 7.6h9.2a4.2 4.2 0 0 1 4.2 4.2l-.6 4.3a2.5 2.5 0 0 1-4.4 1.3L14.2 16H9.8l-1.6 1.4a2.5 2.5 0 0 1-4.4-1.3L3.2 11.8a4.2 4.2 0 0 1 4.2-4.2z"/><path d="M7.2 10v3.2M5.6 11.6h3.2"/><circle cx="15.6" cy="10.8" r=".9" fill="currentColor" stroke="none"/><circle cx="17.8" cy="13" r=".9" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-pergunta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.3a2.9 2.9 0 0 1 5.6 1c0 1.9-2.8 2.2-2.8 3.8M12 17.2h.01"/></g></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6.8V12l3.3 2"/></g></symbol>
+    <symbol id="i-ampulheta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7.2 3c0 5 3.8 6 4.8 9-1 3-4.8 4-4.8 9M16.8 3c0 5-3.8 6-4.8 9 1 3 4.8 4 4.8 9"/></g></symbol>
+    <symbol id="i-raio" viewBox="0 0 24 24"><path d="M13.2 2.2 4.6 13.6h6.3L9.8 21.8l8.8-11.6h-6.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.6 12.7 4.9 4.9 9.9-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-ingresso" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.2a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1.9a1.9 1.9 0 0 0 0 3.8v1.9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1.9a1.9 1.9 0 0 0 0-3.8z"/><path d="M14.2 6.2V8M14.2 11v2M14.2 16v1.8"/></g></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.2" width="18" height="12" rx="2.2"/><path d="M8.2 21h7.6M12 18.2V21M8 3.2 12 6.2l4-3"/></g></symbol>
+    <symbol id="i-coracao" viewBox="0 0 24 24"><path d="M12 20.4S3.8 15.4 3.8 9.5A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 8.2 2.4c0 5.9-8.2 10.9-8.2 10.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-paleta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-1.6-1.2-1.6-1.2-3 0-1 .8-1.7 1.9-1.7H17a4 4 0 0 0 4-4C21 6.3 17 3 12 3z"/><circle cx="7.6" cy="11.6" r="1" fill="currentColor" stroke="none"/><circle cx="10.6" cy="7.6" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="8.1" r="1" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-presente" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1.2"/><path d="M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7M12 8v13M12 8c-1.5-4-6-4-6-1.5C6 8 12 8 12 8zm0 0c1.5-4 6-4 6-1.5C18 8 12 8 12 8z"/></g></symbol>
+    <symbol id="i-trofeu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3.6h8V9a4 4 0 0 1-8 0zM8 5H4.8v1.4A3.6 3.6 0 0 0 8.4 10M16 5h3.2v1.4A3.6 3.6 0 0 1 15.6 10M12 13v3.6M8.4 20.4h7.2M9.8 16.6h4.4l.6 3.8H9.2z"/></g></symbol>
+    <symbol id="i-alerta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2.6 20h18.8zM12 9.2v4.9M12 17.2h.01"/></g></symbol>
+    <symbol id="i-bandeira" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 21V3.6M5.5 4.6h12.2l-2.3 3.5 2.3 3.5H5.5"/></g></symbol>
+    <symbol id="i-lista" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8.4 6.4h11.8M8.4 12h11.8M8.4 17.6h11.8"/><circle cx="4.2" cy="6.4" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.2" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.2" cy="17.6" r="1.1" fill="currentColor" stroke="none"/></g></symbol>
+  </svg>
+
+  <header class="topo">
+    <div class="marca">
+      <div class="emblema" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <defs>
+            <linearGradient id="emb-vinho" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c2273a"/><stop offset=".55" stop-color="#8a1524"/><stop offset="1" stop-color="#520a13"/></linearGradient>
+            <linearGradient id="emb-ouro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3d4"/><stop offset=".48" stop-color="#ffd27a"/><stop offset="1" stop-color="#dc8f2c"/></linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#emb-vinho)"/>
+          <rect x="2" y="2" width="60" height="60" rx="17" fill="none" stroke="rgba(255,220,150,.55)" stroke-width="1.4"/>
+          <path d="M9 47c8-5 38-5 46 0l-3 10c-9-4-31-4-40 0z" fill="#4d0912" opacity=".8"/>
+          <path d="M10 50c8-4 36-4 44 0" fill="none" stroke="url(#emb-ouro)" stroke-width="1.5" stroke-linecap="round" opacity=".9"/>
+          <path d="M32 11.5l4.55 9.4 10.3 1.45-7.48 7.22 1.8 10.28L32 35l-9.17 4.85 1.8-10.28-7.48-7.22 10.3-1.45z" fill="url(#emb-ouro)" stroke="#7a3f08" stroke-width=".8" stroke-linejoin="round"/>
+          <path d="M47 13.5l1.1 2.6 2.6 1.1-2.6 1.1-1.1 2.6-1.1-2.6-2.6-1.1 2.6-1.1z" fill="#ffe9b8"/>
+          <circle cx="17.6" cy="30" r="1.4" fill="#ffe9b8" opacity=".9"/>
+          <circle cx="49.4" cy="34" r="1" fill="#ffe9b8" opacity=".8"/>
+        </svg>
+      </div>
+      <div class="marca-txt">
+        <h1>Tapete Vermelho <em>· Duelo de Estrelas</em></h1>
+        <p class="sub"><span>Dublagem pt-BR</span><i>◆</i><span>Quiz na voz do Narrador V02</span><i>◆</i><span>ao vivo</span></p>
+      </div>
+    </div>
+    <div class="topo-lado">
+      <div class="chip-live" id="chip-live" title="Atualização automática a cada 3 segundos">
+        <span class="sinal" aria-hidden="true"></span>
+        <span id="live-txt">CONECTANDO</span>
+        <span class="live-sep" aria-hidden="true"></span>
+        <span class="desde"><span id="desde-rot" class="desde-rot">aguardando</span> <b id="desde">…</b></span>
+      </div>
+      <div class="chip-hora" aria-label="Hora da última leitura">
+        <b id="hora">--:--:--</b>
+        <i id="data">--/--/----</i>
+      </div>
+    </div>
+  </header>
+
+  <section class="placar" aria-label="Placar geral">
+    <article class="card card-falas" id="card-falas">
+      <div class="cab">
+        <div class="rotulo"><svg class="ic"><use href="#i-microfone"/></svg><span>Falas <span class="rot-extra">da dublagem</span></span><span class="linha"></span></div>
+        <span class="selo selo-ok" id="falas-selo"><svg class="ic"><use href="#i-check"/></svg><span class="selo-txt">completo</span></span>
+      </div>
+      <div class="falas-corpo">
+        <div class="falas-num"><b id="falas-prontas">149</b><span class="de">/ <span id="falas-total">149</span></span></div>
+        <div class="falas-info">
+          <div class="barra barra-verde" role="progressbar" aria-label="Falas prontas"><i id="barra-falas" style="width:0%"></i></div>
+          <div class="falas-min" id="falas-min">149 falas · 5 vozes · MP3 mono 24 kHz</div>
+        </div>
+      </div>
+      <ul class="vozes" id="vozes" aria-label="Falas por voz"></ul>
+    </article>
+
+    <article class="card card-quiz" id="card-quiz">
+      <div class="cab">
+        <div class="rotulo"><svg class="ic"><use href="#i-pergunta"/></svg><span>Quiz<span class="rot-extra"> · 500 perguntas</span></span><span class="linha"></span></div>
+        <span class="faltam" id="quiz-faltam">faltam <b>—</b></span>
+      </div>
+      <div class="quiz-corpo">
+        <div class="quiz-num"><b id="quiz-prontos">0</b><span class="de">/ <span id="quiz-total">500</span></span></div>
+        <div class="quiz-dir">
+          <div class="quiz-pct"><b id="quiz-pct">0%</b><span>concluído</span></div>
+          <div class="quiz-marco" id="quiz-marco"></div>
+        </div>
+      </div>
+      <div class="barra barra-quiz" role="progressbar" aria-label="Perguntas prontas"><i id="barra-quiz" style="width:0%"></i><span class="barra-brilho" aria-hidden="true"></span></div>
+      <div class="cat-barra" id="cat-barra" aria-hidden="true"></div>
+      <div class="quiz-legenda" id="quiz-legenda"></div>
+    </article>
+  </section>
+
+  <main class="miolo">
+    <article class="card card-agora" id="card-agora" data-modo="vazio">
+      <div class="cab">
+        <div class="rotulo"><span class="eq" id="agora-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="agora-rotulo">Aguardando</span><span class="linha"></span></div>
+        <span class="agora-num" id="agora-num">—</span>
+      </div>
+      <div class="agora-corpo" id="agora-corpo">
+        <div class="agora-tags" id="agora-tags"></div>
+        <p class="agora-texto" id="agora-texto">Conectando ao painel de dublagem…</p>
+      </div>
+      <div class="agora-pe" id="agora-pe">
+        <div class="voz-quem">
+          <span class="voz-selo" aria-hidden="true">N</span>
+          <span class="voz-nome"><b>Narrador</b><i>Voz do Quiz · V02</i></span>
+        </div>
+        <div class="agora-cron">
+          <div class="cron-top"><span id="agora-decorrido-rot">gerando há <b id="agora-decorrido">00:00</b></span><span id="agora-esperado-rot">média <b id="agora-esperado">01:45</b></span></div>
+          <div class="barra barra-agora"><i id="barra-agora" style="width:0%"></i></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card card-ritmo" id="card-ritmo">
+      <div class="cab">
+        <div class="rotulo"><svg class="ic"><use href="#i-raio"/></svg><span>Ritmo e término</span><span class="linha"></span></div>
+        <span class="ritmo-nota" id="ritmo-base">mediana recente</span>
+      </div>
+      <div class="ritmo-grid">
+        <div class="metrica">
+          <span class="m-rot">ritmo</span>
+          <div class="m-val"><b id="ritmo-min">—</b><i>min / pergunta</i></div>
+          <span class="m-sub" id="ritmo-hora">—</span>
+        </div>
+        <div class="metrica">
+          <span class="m-rot">término estimado</span>
+          <div class="m-val"><b id="eta-hora" class="ouro">--:--</b><i id="eta-quando">—</i></div>
+          <span class="m-sub"><svg class="ic"><use href="#i-relogio"/></svg><span id="eta-resta">—</span></span>
+        </div>
+        <div class="metrica">
+          <span class="m-rot">falta</span>
+          <div class="m-val"><b id="falta-tempo">—</b></div>
+          <span class="m-sub" id="falta-perg">—</span>
+        </div>
+      </div>
+      <div class="spark-wrap">
+        <svg id="spark-svg" role="img" aria-label="Gráfico do ritmo nas últimas perguntas"></svg>
+        <span class="spark-nota" id="spark-nota">coletando o ritmo…</span>
+      </div>
+    </article>
+
+    <article class="card card-hist" id="card-hist">
+      <div class="cab">
+        <div class="rotulo"><svg class="ic"><use href="#i-check"/></svg><span>Últimas concluídas</span><span class="linha"></span></div>
+        <span class="hist-nota">tempo por pergunta</span>
+      </div>
+      <ul class="hist-lista" id="historico-lista"></ul>
+    </article>
+
+    <article class="card card-agentes" id="card-agentes">
+      <div class="cab">
+        <div class="rotulo"><svg class="ic"><use href="#i-estrela"/></svg><span>Quem está trabalhando</span><span class="linha"></span></div>
+      </div>
+      <ul class="agentes-lista" id="agentes-lista"></ul>
+    </article>
+  </main>
+
+  <section class="card card-fila" id="card-fila" aria-label="Próximas na fila">
+    <div class="cab">
+      <div class="rotulo"><svg class="ic"><use href="#i-lista"/></svg><span>Próximas na fila</span><span class="linha"></span></div>
+      <span class="fila-nota" id="fila-nota">ordem de geração</span>
+    </div>
+    <ul class="fila-itens" id="fila-itens"></ul>
+  </section>
+
+  <footer class="rodape">
+    <span>Tapete Vermelho: Duelo de Estrelas · dublagem pt-BR · dados lidos do painel local do VoiceStudio (somente leitura)</span>
+    <span class="rodape-dir"><span class="ponto-verde"></span><span id="rodape-fonte">ao vivo</span> · atualização automática a cada 3 s</span>
+  </footer>
+
+  <noscript><div class="aviso-noscript">Ative o JavaScript para ver o painel em tempo real.</div></noscript>
+</div>
+<script src="cfg.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
