@@ -1,1 +1,1 @@
-window.TAPETE_CFG = {"tunel": "https://gospel-innocent-existence-thehun.trycloudflare.com", "gist": "https://gist.githubusercontent.com/JTLTDA/454fe6433f4e6c22bf198610161da62b/raw/estado.json", "snapshot": "dados.json", "gerado_em": 1798275693};
+window.TAPETE_CFG = {"tunel": "https://gospel-innocent-existence-thehun.trycloudflare.com", "gist": "https://gist.githubusercontent.com/JTLTDA/454fe6433f4e6c22bf198610161da62b/raw/estado.json", "snapshot": "dados.json", "gerado_em": 1798276610};
